@@ -1,0 +1,41 @@
+2025-11-25 12:52:05 - root - INFO - ============================================================
+2025-11-25 12:52:05 - root - INFO - Logging initialized
+2025-11-25 12:52:05 - root - INFO - Log file: ./logs\20251125_125205\bcteachers_20251125_125205.log
+2025-11-25 12:52:05 - root - INFO - Log level: DEBUG
+2025-11-25 12:52:05 - root - INFO - Run timestamp: 20251125_125205
+2025-11-25 12:52:05 - root - INFO - ============================================================
+2025-11-25 12:52:05 - __main__ - INFO - Parsing 2024 report: ./downloads\20251125_124456\2024\(PDF) 2024 Annual report.pdf
+2025-11-25 12:52:05 - __main__ - INFO - Extracting table from 2024 report: ./downloads\20251125_124456\2024\(PDF) 2024 Annual report.pdf
+2025-11-25 12:52:05 - __main__ - INFO - Searching for INVESTMENT PORTFOLIO table...
+2025-11-25 12:52:06 - __main__ - INFO - Found strong match on page 3 (keyword: 'as at December 31')
+2025-11-25 12:52:06 - __main__ - DEBUG - Found weak match on page 4 (keyword: 'as at December 31')
+2025-11-25 12:52:07 - __main__ - DEBUG - Found weak match on page 9 (keyword: 'as at December 31')
+2025-11-25 12:52:07 - __main__ - DEBUG - Found weak match on page 14 (keyword: 'as at December 31')
+2025-11-25 12:52:08 - __main__ - DEBUG - Found weak match on page 22 (keyword: 'as at December 31')
+2025-11-25 12:52:09 - __main__ - DEBUG - Found weak match on page 34 (keyword: 'as at December 31')
+2025-11-25 12:52:10 - __main__ - INFO - Found strong match on page 36 (keyword: 'as at December 31')
+2025-11-25 12:52:10 - __main__ - INFO - Found strong match on page 39 (keyword: 'INVESTMENT PORTFOLIO')
+2025-11-25 12:52:10 - __main__ - INFO - Found strong match on page 39 (keyword: 'as at December 31')
+2025-11-25 12:52:10 - __main__ - DEBUG - Found weak match on page 40 (keyword: 'as at December 31')
+2025-11-25 12:52:10 - __main__ - INFO - Found strong match on page 41 (keyword: 'as at December 31')
+2025-11-25 12:52:10 - __main__ - DEBUG - Found weak match on page 42 (keyword: 'as at December 31')
+2025-11-25 12:52:10 - __main__ - INFO - Found strong match on page 43 (keyword: 'as at December 31')
+2025-11-25 12:52:11 - __main__ - INFO - Found strong match on page 44 (keyword: 'as at December 31')
+2025-11-25 12:52:11 - __main__ - DEBUG - Found weak match on page 45 (keyword: 'as at December 31')
+2025-11-25 12:52:15 - __main__ - DEBUG - Found weak match on page 64 (keyword: 'as at December 31')
+2025-11-25 12:52:15 - __main__ - DEBUG - Found weak match on page 65 (keyword: 'as at December 31')
+2025-11-25 12:52:15 - __main__ - DEBUG - Found weak match on page 66 (keyword: 'as at December 31')
+2025-11-25 12:52:15 - __main__ - DEBUG - Found weak match on page 69 (keyword: 'as at December 31')
+2025-11-25 12:52:16 - __main__ - DEBUG - Found weak match on page 72 (keyword: 'as at December 31')
+2025-11-25 12:52:17 - __main__ - DEBUG - Found weak match on page 76 (keyword: 'as at December 31')
+2025-11-25 12:52:21 - __main__ - DEBUG - Found weak match on page 91 (keyword: 'as at December 31')
+2025-11-25 12:52:22 - __main__ - DEBUG - Found weak match on page 92 (keyword: 'as at December 31')
+2025-11-25 12:52:22 - __main__ - DEBUG - Found weak match on page 93 (keyword: 'as at December 31')
+2025-11-25 12:52:26 - __main__ - DEBUG - Found weak match on page 100 (keyword: 'as at December 31')
+2025-11-25 12:52:26 - __main__ - INFO - Found strong match on page 101 (keyword: 'as at December 31')
+2025-11-25 12:52:28 - __main__ - DEBUG - Found weak match on page 103 (keyword: 'as at December 31')
+2025-11-25 12:52:31 - __main__ - DEBUG - Found weak match on page 113 (keyword: 'as at December 31')
+2025-11-25 12:52:31 - __main__ - INFO - Using page 3 (strong match)
+2025-11-25 12:52:31 - __main__ - INFO - Found 4 table(s) on page 3
+2025-11-25 12:52:31 - __main__ - WARNING - Using largest table (table #4) as fallback
+2025-11-25 12:52:31 - __main__ - INFO - Table saved to: ./downloads\20251125_124456\2024\extracted_tables\investment_table_2024.txt

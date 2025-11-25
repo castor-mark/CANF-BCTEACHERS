@@ -1,0 +1,16 @@
+# BC Teachers' Pension Plan Data Collection
+# Python package dependencies
+
+# Web scraping and browser automation
+selenium==4.27.1
+selenium-stealth==1.0.6
+requests==2.31.0
+
+# PDF parsing and table extraction
+pdfplumber==0.11.7
+
+# Excel file generation
+xlwt==1.3.0
+
+# Additional dependencies
+urllib3==2.1.0

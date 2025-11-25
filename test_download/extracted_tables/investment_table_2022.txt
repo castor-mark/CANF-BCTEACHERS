@@ -1,0 +1,72 @@
+================================================================================
+INVESTMENT PORTFOLIO TABLE - 2022
+Source: (PDF) 2022 Annual report.pdf
+Page: 15
+================================================================================
+
+STRUCTURED TABLE EXTRACTION:
+--------------------------------------------------------------------------------
+
+Table 1:
+--------------------------------------------------------------------------------
+            Market value
+($ millions)  Asset mix
+market value (%)
+
+Table 2:
+--------------------------------------------------------------------------------
+Leverage    (3,622)     (10.1)    
+
+Table 3:
+--------------------------------------------------------------------------------
+Credit      4,281       11.9      
+
+Table 4:
+--------------------------------------------------------------------------------
+Canadian equities  1,007       2.8       
+
+Table 5:
+--------------------------------------------------------------------------------
+Emerging markets equities  1,751       4.9       
+
+Table 6:
+--------------------------------------------------------------------------------
+Private equity1  5,460       15.2      
+
+Table 7:
+--------------------------------------------------------------------------------
+Centralized currency management  214         0.6       
+
+Table 8:
+--------------------------------------------------------------------------------
+Total investments  35,897      100.0     
+
+
+================================================================================
+RAW TEXT EXTRACTION:
+================================================================================
+
+Plan financials
+INVESTMENTS HELD
+as at December 31, 2022
+Market value Asset mix
+($ millions) market value (%)
+Short-term $ 831 2.3
+Leverage (3,622) (10.1)
+Bonds 8,366 23.3
+Credit 4,281 11.9
+Mortgages 1,225 3.4
+Canadian equities 1,007 2.8
+Global equities 5,689 15.9
+Emerging markets equities 1,751 4.9
+Real estate1 6,463 18.0
+Private equity1 5,460 15.2
+Infrastructure and renewable resources 4,231 11.8
+Centralized currency management 214 0.6
+Cash and unsettled trades 1 0.0
+Total investments 35,897 100.0
+2021 comparison $37,718
+1 Asset classifications vary from the financial statements for the purpose of
+performance reporting.
+tpp.pensionsbc.ca 13 Annual Report 2022
+================================================================================

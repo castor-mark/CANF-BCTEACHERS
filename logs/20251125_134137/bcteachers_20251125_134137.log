@@ -1,0 +1,12 @@
+2025-11-25 13:41:37 - root - INFO - ============================================================
+2025-11-25 13:41:37 - root - INFO - Logging initialized
+2025-11-25 13:41:37 - root - INFO - Log file: ./logs\20251125_134137\bcteachers_20251125_134137.log
+2025-11-25 13:41:37 - root - INFO - Log level: DEBUG
+2025-11-25 13:41:37 - root - INFO - Run timestamp: 20251125_134137
+2025-11-25 13:41:37 - root - INFO - ============================================================
+2025-11-25 13:41:37 - parser - INFO - Extracting table from 2023 report: C:\Users\Mark Castro\Documents\CANF-BCTEACHERS\test_download\(PDF) 2023 Annual report.pdf
+2025-11-25 13:41:37 - parser - INFO - Searching for INVESTMENT PORTFOLIO table...
+2025-11-25 13:41:40 - parser - INFO - Found INVESTMENT PORTFOLIO table on page 20
+2025-11-25 13:41:40 - parser - INFO - Attempting structured table extraction...
+2025-11-25 13:41:40 - parser - INFO - Found 1 table(s) on page
+2025-11-25 13:41:40 - parser - INFO - Table saved to: C:\Users\Mark Castro\Documents\CANF-BCTEACHERS\test_download\extracted_tables\investment_table_2023.txt

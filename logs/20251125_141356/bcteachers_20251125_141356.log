@@ -1,0 +1,24 @@
+2025-11-25 14:13:56 - root - INFO - ============================================================
+2025-11-25 14:13:56 - root - INFO - Logging initialized
+2025-11-25 14:13:56 - root - INFO - Log file: ./logs\20251125_141356\bcteachers_20251125_141356.log
+2025-11-25 14:13:56 - root - INFO - Log level: DEBUG
+2025-11-25 14:13:56 - root - INFO - Run timestamp: 20251125_141356
+2025-11-25 14:13:56 - root - INFO - ============================================================
+2025-11-25 14:13:56 - __main__ - INFO - ============================================================
+2025-11-25 14:13:56 - __main__ - INFO - Generating output files...
+2025-11-25 14:13:56 - __main__ - INFO - ============================================================
+2025-11-25 14:13:56 - __main__ - INFO - Output directory: ./output\20251125_141356\20251125_141356
+2025-11-25 14:13:56 - __main__ - INFO - Generating DATA Excel file...
+2025-11-25 14:13:56 - __main__ - INFO - DATA file generated: CANF_BCTEACHERS_DATA_20251125.xls
+2025-11-25 14:13:56 - __main__ - INFO -   Rows: 4 (2 header + 2 data)
+2025-11-25 14:13:56 - __main__ - INFO -   Columns: 16 (1 year + 15 metrics)
+2025-11-25 14:13:56 - __main__ - INFO - Generating META Excel file...
+2025-11-25 14:13:56 - __main__ - INFO - META file generated: CANF_BCTEACHERS_META_20251125.xls
+2025-11-25 14:13:56 - __main__ - INFO -   Rows: 16 (1 header + 15 metrics)
+2025-11-25 14:13:56 - __main__ - INFO - Creating ZIP archive...
+2025-11-25 14:13:56 - __main__ - INFO -   Added: CANF_BCTEACHERS_DATA_20251125.xls
+2025-11-25 14:13:56 - __main__ - INFO -   Added: CANF_BCTEACHERS_META_20251125.xls
+2025-11-25 14:13:56 - __main__ - INFO - ZIP archive created: CANF_BCTEACHERS_20251125.zip (3,940 bytes)
+2025-11-25 14:13:56 - __main__ - INFO - ============================================================
+2025-11-25 14:13:56 - __main__ - INFO - All output files generated successfully
+2025-11-25 14:13:56 - __main__ - INFO - ============================================================

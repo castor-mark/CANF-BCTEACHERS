@@ -1,0 +1,29 @@
+2025-11-25 13:00:31 - root - INFO - ============================================================
+2025-11-25 13:00:31 - root - INFO - Logging initialized
+2025-11-25 13:00:31 - root - INFO - Log file: ./logs\20251125_130031\bcteachers_20251125_130031.log
+2025-11-25 13:00:31 - root - INFO - Log level: DEBUG
+2025-11-25 13:00:31 - root - INFO - Run timestamp: 20251125_130031
+2025-11-25 13:00:31 - root - INFO - ============================================================
+2025-11-25 13:00:31 - __main__ - INFO - Parsing 2024 report: ./downloads\20251125_124456\2024\(PDF) 2024 Annual report.pdf
+2025-11-25 13:00:31 - __main__ - INFO - Searching for INVESTMENT PORTFOLIO table...
+2025-11-25 13:00:36 - __main__ - INFO - Found INVESTMENT PORTFOLIO table on page 39
+2025-11-25 13:00:36 - __main__ - DEBUG - Extracted SHORTTERMINVESTMENTS: 623
+2025-11-25 13:00:36 - __main__ - DEBUG - Extracted LEVERAGE: -4142 (negative)
+2025-11-25 13:00:36 - __main__ - DEBUG - Extracted BONDS: 10621
+2025-11-25 13:00:36 - __main__ - DEBUG - Extracted CREDIT: 6584
+2025-11-25 13:00:36 - __main__ - DEBUG - Extracted MORTGAGES: 1854
+2025-11-25 13:00:36 - __main__ - DEBUG - Extracted DOMESTICEQUITIES: 1214
+2025-11-25 13:00:36 - __main__ - DEBUG - Extracted DEVELOPEDEQUITIES: 4376
+2025-11-25 13:00:36 - __main__ - DEBUG - Extracted EMEQUITIES: 1144
+2025-11-25 13:00:36 - __main__ - DEBUG - Extracted REALESTATE: 6481
+2025-11-25 13:00:36 - __main__ - DEBUG - Extracted PRIVATEEQUITY: 6663
+2025-11-25 13:00:36 - __main__ - DEBUG - Extracted INFRASTRUCTURE: 5651
+2025-11-25 13:00:36 - __main__ - DEBUG - Extracted CENTRCURMANAGE: 256
+2025-11-25 13:00:36 - __main__ - DEBUG - Extracted CASH: 8
+2025-11-25 13:00:36 - __main__ - DEBUG - Extracted TOTAL: 41333
+2025-11-25 13:00:36 - __main__ - INFO - Extracting table from 2024 report: ./downloads\20251125_124456\2024\(PDF) 2024 Annual report.pdf
+2025-11-25 13:00:36 - __main__ - INFO - Searching for INVESTMENT PORTFOLIO table...
+2025-11-25 13:00:40 - __main__ - INFO - Found INVESTMENT PORTFOLIO table on page 39
+2025-11-25 13:00:40 - __main__ - INFO - Table saved to: ./downloads\20251125_124456\2024\extracted_tables\investment_table_2024.txt
+2025-11-25 13:00:40 - __main__ - WARNING - Missing categories: ['OTHER']
+2025-11-25 13:00:40 - __main__ - INFO - Successfully extracted 14 investment categories

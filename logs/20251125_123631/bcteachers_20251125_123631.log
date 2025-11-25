@@ -1,0 +1,15 @@
+2025-11-25 12:36:32 - root - INFO - ============================================================
+2025-11-25 12:36:32 - root - INFO - Logging initialized
+2025-11-25 12:36:32 - root - INFO - Log file: ./logs\20251125_123631\bcteachers_20251125_123631.log
+2025-11-25 12:36:32 - root - INFO - Log level: DEBUG
+2025-11-25 12:36:32 - root - INFO - Run timestamp: 20251125_123631
+2025-11-25 12:36:32 - root - INFO - ============================================================
+2025-11-25 12:36:35 - __main__ - INFO - Chrome driver initialized
+2025-11-25 12:36:35 - __main__ - INFO - Download directory: C:\Users\Mark Castro\Documents\CANF-BCTEACHERS\downloads\20251125_123631
+2025-11-25 12:36:35 - __main__ - INFO - Navigating to https://tpp.pensionsbc.ca/annual-report
+2025-11-25 12:36:47 - __main__ - INFO - Page loaded successfully
+2025-11-25 12:36:47 - __main__ - INFO - Extracting report links...
+2025-11-25 12:36:47 - __main__ - INFO - Found 0 paragraph elements
+2025-11-25 12:36:47 - __main__ - INFO - Extracted 0 valid report links
+2025-11-25 12:36:47 - __main__ - ERROR - No report links found
+2025-11-25 12:36:50 - __main__ - INFO - Browser closed

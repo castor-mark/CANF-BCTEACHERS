@@ -1,0 +1,12 @@
+2025-11-25 13:41:01 - root - INFO - ============================================================
+2025-11-25 13:41:01 - root - INFO - Logging initialized
+2025-11-25 13:41:01 - root - INFO - Log file: ./logs\20251125_134101\bcteachers_20251125_134101.log
+2025-11-25 13:41:01 - root - INFO - Log level: DEBUG
+2025-11-25 13:41:01 - root - INFO - Run timestamp: 20251125_134101
+2025-11-25 13:41:01 - root - INFO - ============================================================
+2025-11-25 13:41:01 - parser - INFO - Extracting table from 2022 report: C:\Users\Mark Castro\Documents\CANF-BCTEACHERS\test_download\(PDF) 2022 Annual report.pdf
+2025-11-25 13:41:01 - parser - INFO - Searching for INVESTMENT PORTFOLIO table...
+2025-11-25 13:41:04 - parser - INFO - Found INVESTMENT PORTFOLIO table on page 15
+2025-11-25 13:41:04 - parser - INFO - Attempting structured table extraction...
+2025-11-25 13:41:04 - parser - INFO - Found 8 table(s) on page
+2025-11-25 13:41:04 - parser - INFO - Table saved to: C:\Users\Mark Castro\Documents\CANF-BCTEACHERS\test_download\extracted_tables\investment_table_2022.txt

@@ -1,0 +1,15 @@
+2025-11-25 14:13:01 - root - INFO - ============================================================
+2025-11-25 14:13:01 - root - INFO - Logging initialized
+2025-11-25 14:13:01 - root - INFO - Log file: ./logs\20251125_141301\bcteachers_20251125_141301.log
+2025-11-25 14:13:01 - root - INFO - Log level: DEBUG
+2025-11-25 14:13:01 - root - INFO - Run timestamp: 20251125_141301
+2025-11-25 14:13:01 - root - INFO - ============================================================
+2025-11-25 14:13:01 - __main__ - INFO - ============================================================
+2025-11-25 14:13:01 - __main__ - INFO - Generating output files...
+2025-11-25 14:13:01 - __main__ - INFO - ============================================================
+2025-11-25 14:13:01 - __main__ - INFO - Output directory: ./output\20251125_141301\20251125_141301
+2025-11-25 14:13:01 - __main__ - INFO - Generating DATA Excel file...
+2025-11-25 14:13:01 - __main__ - INFO - DATA file generated: CANF_BCTEACHERS_DATA_20251125.xls
+2025-11-25 14:13:01 - __main__ - INFO -   Rows: 4 (2 header + 2 data)
+2025-11-25 14:13:01 - __main__ - INFO -   Columns: 16 (1 year + 15 metrics)
+2025-11-25 14:13:01 - __main__ - INFO - Generating META Excel file...

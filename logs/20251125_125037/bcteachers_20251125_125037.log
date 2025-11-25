@@ -1,0 +1,13 @@
+2025-11-25 12:50:37 - root - INFO - ============================================================
+2025-11-25 12:50:37 - root - INFO - Logging initialized
+2025-11-25 12:50:37 - root - INFO - Log file: ./logs\20251125_125037\bcteachers_20251125_125037.log
+2025-11-25 12:50:37 - root - INFO - Log level: DEBUG
+2025-11-25 12:50:37 - root - INFO - Run timestamp: 20251125_125037
+2025-11-25 12:50:37 - root - INFO - ============================================================
+2025-11-25 12:50:37 - __main__ - INFO - Parsing 2024 report: ./downloads\20251125_124456\2024\(PDF) 2024 Annual report.pdf
+2025-11-25 12:50:37 - __main__ - INFO - Extracting table from 2024 report: ./downloads\20251125_124456\2024\(PDF) 2024 Annual report.pdf
+2025-11-25 12:50:37 - __main__ - INFO - Searching for INVESTMENT PORTFOLIO table...
+2025-11-25 12:50:38 - __main__ - INFO - Found table on page 3 (keyword: 'as at December 31')
+2025-11-25 12:50:38 - __main__ - INFO - Found 4 table(s) on page 3
+2025-11-25 12:50:38 - __main__ - WARNING - Using largest table (table #4) as fallback
+2025-11-25 12:50:38 - __main__ - INFO - Table saved to: ./downloads\20251125_124456\2024\extracted_tables\investment_table_2024.txt

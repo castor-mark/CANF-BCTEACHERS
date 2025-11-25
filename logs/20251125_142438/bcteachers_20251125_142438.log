@@ -1,0 +1,114 @@
+2025-11-25 14:24:39 - root - INFO - ============================================================
+2025-11-25 14:24:39 - root - INFO - Logging initialized
+2025-11-25 14:24:39 - root - INFO - Log file: ./logs\20251125_142438\bcteachers_20251125_142438.log
+2025-11-25 14:24:39 - root - INFO - Log level: DEBUG
+2025-11-25 14:24:39 - root - INFO - Run timestamp: 20251125_142438
+2025-11-25 14:24:39 - root - INFO - ============================================================
+2025-11-25 14:24:39 - __main__ - INFO - 
+2025-11-25 14:24:39 - __main__ - INFO - ================================================================================
+2025-11-25 14:24:39 - __main__ - INFO - BC TEACHERS' PENSION PLAN - DATA COLLECTION WORKFLOW
+2025-11-25 14:24:39 - __main__ - INFO - ================================================================================
+2025-11-25 14:24:39 - __main__ - INFO - Run timestamp: 20251125_142438
+2025-11-25 14:24:39 - __main__ - INFO - Target year: 2024
+2025-11-25 14:24:39 - __main__ - INFO - Process all years: False
+2025-11-25 14:24:39 - __main__ - INFO - ================================================================================
+2025-11-25 14:24:39 - __main__ - INFO - 
+2025-11-25 14:24:39 - __main__ - INFO - 
+2025-11-25 14:24:39 - __main__ - INFO - STEP 1: DOWNLOADING ANNUAL REPORTS
+2025-11-25 14:24:39 - __main__ - INFO - --------------------------------------------------------------------------------
+2025-11-25 14:24:42 - scraper - INFO - Chrome driver initialized
+2025-11-25 14:24:42 - scraper - INFO - Download directory: C:\Users\Mark Castro\Documents\CANF-BCTEACHERS\downloads\20251125_142438
+2025-11-25 14:24:42 - scraper - INFO - Navigating to https://tpp.pensionsbc.ca/annual-report
+2025-11-25 14:24:54 - scraper - INFO - Page loaded successfully
+2025-11-25 14:24:54 - scraper - INFO - Extracting report links...
+2025-11-25 14:24:54 - scraper - INFO - Found annual reports container
+2025-11-25 14:24:54 - scraper - INFO - Found 6 paragraph elements
+2025-11-25 14:24:54 - scraper - DEBUG - Found: 2024 - 2024 Annual Report - Posted: Posted: August 28, 2025
+2025-11-25 14:24:54 - scraper - DEBUG - Found: 2023 - 2023 Annual Report - Posted: Posted: August 6, 2024
+2025-11-25 14:24:54 - scraper - DEBUG - Found: 2022 - 2022 Annual Report - Posted: Posted: July 20, 2023
+2025-11-25 14:24:54 - scraper - DEBUG - Found: 2021 - 2021 Annual Report - Posted: Posted: August 8, 2022
+2025-11-25 14:24:54 - scraper - DEBUG - Found: 2020 - 2020 Annual Report - Posted: Posted: August 16, 2021
+2025-11-25 14:24:54 - scraper - INFO - Extracted 5 valid report links
+2025-11-25 14:24:54 - scraper - INFO - Mode: Specific year 2024 - 1 report(s)
+2025-11-25 14:24:54 - scraper - INFO - Downloading 2024 - 2024 Annual Report
+2025-11-25 14:24:54 - scraper - DEBUG - Page-based download (auto-download): https://tpp.pensionsbc.ca/documents/d/teachers/tpp-2024-annual-report
+2025-11-25 14:24:54 - scraper - INFO - Downloading 2024 via browser navigation - 2024 Annual Report
+2025-11-25 14:25:05 - scraper - INFO - Downloaded: 2024 - 14914338 bytes
+2025-11-25 14:25:09 - scraper - INFO - Browser closed
+2025-11-25 14:25:09 - __main__ - INFO - ✓ Downloaded 1 report(s)
+2025-11-25 14:25:09 - __main__ - INFO - 
+2025-11-25 14:25:09 - __main__ - INFO - 
+2025-11-25 14:25:09 - __main__ - INFO - STEP 2: PARSING INVESTMENT TABLES
+2025-11-25 14:25:09 - __main__ - INFO - --------------------------------------------------------------------------------
+2025-11-25 14:25:09 - __main__ - INFO - Parsing 2024 report...
+2025-11-25 14:25:09 - parser - INFO - Parsing 2024 report: C:\Users\Mark Castro\Documents\CANF-BCTEACHERS\downloads\20251125_142438\2024\(PDF) 2024 Annual report.pdf
+2025-11-25 14:25:09 - parser - INFO - Searching for INVESTMENT PORTFOLIO table...
+2025-11-25 14:25:16 - parser - INFO - Found INVESTMENT PORTFOLIO table on page 39
+2025-11-25 14:25:16 - parser - DEBUG - Extracted SHORTTERMINVESTMENTS: 623 (3+ digits)
+2025-11-25 14:25:16 - parser - DEBUG - Extracted LEVERAGE: -4142 (negative)
+2025-11-25 14:25:16 - parser - DEBUG - Extracted BONDS: 10621 (comma format)
+2025-11-25 14:25:16 - parser - DEBUG - Extracted CREDIT: 6584 (comma format)
+2025-11-25 14:25:16 - parser - DEBUG - Extracted MORTGAGES: 1854 (comma format)
+2025-11-25 14:25:16 - parser - DEBUG - Extracted DOMESTICEQUITIES: 1214 (comma format)
+2025-11-25 14:25:16 - parser - DEBUG - Extracted DEVELOPEDEQUITIES: 4376 (comma format)
+2025-11-25 14:25:16 - parser - DEBUG - Extracted EMEQUITIES: 1144 (comma format)
+2025-11-25 14:25:16 - parser - DEBUG - Extracted REALESTATE: 6481 (comma format)
+2025-11-25 14:25:16 - parser - DEBUG - Extracted PRIVATEEQUITY: 6663 (comma format)
+2025-11-25 14:25:16 - parser - DEBUG - Extracted INFRASTRUCTURE: 5651 (comma format)
+2025-11-25 14:25:16 - parser - DEBUG - Extracted CENTRCURMANAGE: 256 (3+ digits)
+2025-11-25 14:25:16 - parser - DEBUG - Extracted TOTAL: 41333 (comma format)
+2025-11-25 14:25:16 - parser - INFO - Extracting table from 2024 report: C:\Users\Mark Castro\Documents\CANF-BCTEACHERS\downloads\20251125_142438\2024\(PDF) 2024 Annual report.pdf
+2025-11-25 14:25:16 - parser - INFO - Searching for INVESTMENT PORTFOLIO table...
+2025-11-25 14:25:22 - parser - INFO - Found INVESTMENT PORTFOLIO table on page 39
+2025-11-25 14:25:22 - parser - INFO - Attempting structured table extraction...
+2025-11-25 14:25:22 - parser - INFO - Found 1 table(s) on page
+2025-11-25 14:25:22 - parser - INFO - Table saved to: C:\Users\Mark Castro\Documents\CANF-BCTEACHERS\downloads\20251125_142438\2024\extracted_tables\investment_table_2024.txt
+2025-11-25 14:25:22 - parser - WARNING - Missing categories: ['CASH', 'OTHER']
+2025-11-25 14:25:22 - parser - INFO - Successfully extracted 13 investment categories
+2025-11-25 14:25:22 - __main__ - INFO -   ✓ 2024: Extracted 13 categories
+2025-11-25 14:25:22 - __main__ - INFO - ✓ Parsed 1 report(s)
+2025-11-25 14:25:22 - __main__ - INFO - 
+2025-11-25 14:25:22 - __main__ - INFO - 
+2025-11-25 14:25:22 - __main__ - INFO - STEP 3: GENERATING OUTPUT FILES
+2025-11-25 14:25:22 - __main__ - INFO - --------------------------------------------------------------------------------
+2025-11-25 14:25:22 - file_generator - INFO - ============================================================
+2025-11-25 14:25:22 - file_generator - INFO - Generating output files...
+2025-11-25 14:25:22 - file_generator - INFO - ============================================================
+2025-11-25 14:25:22 - file_generator - INFO - Output directory: ./output\20251125_142438\20251125_142438
+2025-11-25 14:25:22 - file_generator - INFO - Generating DATA Excel file...
+2025-11-25 14:25:22 - file_generator - INFO - DATA file generated: CANF_BCTEACHERS_DATA_20251125.xls
+2025-11-25 14:25:22 - file_generator - INFO -   Rows: 3 (2 header + 1 data)
+2025-11-25 14:25:22 - file_generator - INFO -   Columns: 16 (1 year + 15 metrics)
+2025-11-25 14:25:22 - file_generator - INFO - Generating META Excel file...
+2025-11-25 14:25:22 - file_generator - INFO - META file generated: CANF_BCTEACHERS_META_20251125.xls
+2025-11-25 14:25:22 - file_generator - INFO -   Rows: 16 (1 header + 15 metrics)
+2025-11-25 14:25:22 - file_generator - INFO - Creating ZIP archive...
+2025-11-25 14:25:22 - file_generator - INFO -   Added: CANF_BCTEACHERS_DATA_20251125.xls
+2025-11-25 14:25:22 - file_generator - INFO -   Added: CANF_BCTEACHERS_META_20251125.xls
+2025-11-25 14:25:22 - file_generator - INFO - ZIP archive created: CANF_BCTEACHERS_20251125.zip (3,858 bytes)
+2025-11-25 14:25:22 - file_generator - INFO - ============================================================
+2025-11-25 14:25:22 - file_generator - INFO - All output files generated successfully
+2025-11-25 14:25:22 - file_generator - INFO - ============================================================
+2025-11-25 14:25:22 - __main__ - INFO - ✓ Generated output files in: ./output\20251125_142438\20251125_142438
+2025-11-25 14:25:22 - __main__ - INFO - 
+2025-11-25 14:25:22 - __main__ - INFO - 
+2025-11-25 14:25:22 - __main__ - INFO - ================================================================================
+2025-11-25 14:25:22 - __main__ - INFO - WORKFLOW COMPLETED SUCCESSFULLY
+2025-11-25 14:25:22 - __main__ - INFO - ================================================================================
+2025-11-25 14:25:22 - __main__ - INFO - Downloaded:       1 PDF(s)
+2025-11-25 14:25:22 - __main__ - INFO - Parsed:           1 report(s)
+2025-11-25 14:25:22 - __main__ - INFO - Output directory: ./output\20251125_142438\20251125_142438
+2025-11-25 14:25:22 - __main__ - INFO - 
+2025-11-25 14:25:22 - __main__ - INFO - Generated files:
+2025-11-25 14:25:22 - __main__ - INFO -   - DATA: CANF_BCTEACHERS_DATA_20251125.xls
+2025-11-25 14:25:22 - __main__ - INFO -   - META: CANF_BCTEACHERS_META_20251125.xls
+2025-11-25 14:25:22 - __main__ - INFO -   - ZIP:  CANF_BCTEACHERS_20251125.zip
+2025-11-25 14:25:22 - __main__ - INFO - ================================================================================
+2025-11-25 14:25:22 - __main__ - ERROR - Workflow failed with error: 'charmap' codec can't encode characters in position 2-3: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\Mark Castro\Documents\CANF-BCTEACHERS\orchestrator.py", line 142, in run_complete_workflow
+    print(f"  ├─ {os.path.basename(output_files['data_file'])}")
+  File "C:\Users\Mark Castro\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 2-3: character maps to <undefined>

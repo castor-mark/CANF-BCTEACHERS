@@ -1,0 +1,30 @@
+2025-11-25 13:43:29 - root - INFO - ============================================================
+2025-11-25 13:43:29 - root - INFO - Logging initialized
+2025-11-25 13:43:29 - root - INFO - Log file: ./logs\20251125_134329\bcteachers_20251125_134329.log
+2025-11-25 13:43:29 - root - INFO - Log level: DEBUG
+2025-11-25 13:43:29 - root - INFO - Run timestamp: 20251125_134329
+2025-11-25 13:43:29 - root - INFO - ============================================================
+2025-11-25 13:43:29 - parser - INFO - Parsing 2023 report: C:\Users\Mark Castro\Documents\CANF-BCTEACHERS\test_download\(PDF) 2023 Annual report.pdf
+2025-11-25 13:43:29 - parser - INFO - Searching for INVESTMENT PORTFOLIO table...
+2025-11-25 13:43:33 - parser - INFO - Found INVESTMENT PORTFOLIO table on page 20
+2025-11-25 13:43:33 - parser - DEBUG - Extracted SHORTTERMINVESTMENTS: 770 (3+ digits)
+2025-11-25 13:43:33 - parser - DEBUG - Extracted LEVERAGE: -3740 (negative)
+2025-11-25 13:43:33 - parser - DEBUG - Extracted BONDS: 9746 (comma format)
+2025-11-25 13:43:33 - parser - DEBUG - Extracted CREDIT: 5435 (comma format)
+2025-11-25 13:43:33 - parser - DEBUG - Extracted MORTGAGES: 1643 (comma format)
+2025-11-25 13:43:33 - parser - DEBUG - Extracted DOMESTICEQUITIES: 1391 (comma format)
+2025-11-25 13:43:33 - parser - DEBUG - Extracted DEVELOPEDEQUITIES: 4515 (comma format)
+2025-11-25 13:43:33 - parser - DEBUG - Extracted EMEQUITIES: 1266 (comma format)
+2025-11-25 13:43:33 - parser - DEBUG - Extracted REALESTATE: 6109 (comma format)
+2025-11-25 13:43:33 - parser - DEBUG - Extracted PRIVATEEQUITY: 5959 (comma format)
+2025-11-25 13:43:33 - parser - DEBUG - Extracted INFRASTRUCTURE: 4849 (comma format)
+2025-11-25 13:43:33 - parser - DEBUG - Extracted CENTRCURMANAGE: -84 (negative)
+2025-11-25 13:43:33 - parser - DEBUG - Extracted TOTAL: 37906 (comma format)
+2025-11-25 13:43:33 - parser - INFO - Extracting table from 2023 report: C:\Users\Mark Castro\Documents\CANF-BCTEACHERS\test_download\(PDF) 2023 Annual report.pdf
+2025-11-25 13:43:33 - parser - INFO - Searching for INVESTMENT PORTFOLIO table...
+2025-11-25 13:43:39 - parser - INFO - Found INVESTMENT PORTFOLIO table on page 20
+2025-11-25 13:43:39 - parser - INFO - Attempting structured table extraction...
+2025-11-25 13:43:39 - parser - INFO - Found 1 table(s) on page
+2025-11-25 13:43:39 - parser - INFO - Table saved to: C:\Users\Mark Castro\Documents\CANF-BCTEACHERS\test_download\extracted_tables\investment_table_2023.txt
+2025-11-25 13:43:39 - parser - WARNING - Missing categories: ['CASH', 'OTHER']
+2025-11-25 13:43:39 - parser - INFO - Successfully extracted 13 investment categories

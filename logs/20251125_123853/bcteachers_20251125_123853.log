@@ -1,0 +1,24 @@
+2025-11-25 12:38:53 - root - INFO - ============================================================
+2025-11-25 12:38:53 - root - INFO - Logging initialized
+2025-11-25 12:38:53 - root - INFO - Log file: ./logs\20251125_123853\bcteachers_20251125_123853.log
+2025-11-25 12:38:53 - root - INFO - Log level: DEBUG
+2025-11-25 12:38:53 - root - INFO - Run timestamp: 20251125_123853
+2025-11-25 12:38:53 - root - INFO - ============================================================
+2025-11-25 12:38:56 - __main__ - INFO - Chrome driver initialized
+2025-11-25 12:38:56 - __main__ - INFO - Download directory: C:\Users\Mark Castro\Documents\CANF-BCTEACHERS\downloads\20251125_123853
+2025-11-25 12:38:56 - __main__ - INFO - Navigating to https://tpp.pensionsbc.ca/annual-report
+2025-11-25 12:39:07 - __main__ - INFO - Page loaded successfully
+2025-11-25 12:39:07 - __main__ - INFO - Extracting report links...
+2025-11-25 12:39:07 - __main__ - INFO - Found annual reports container
+2025-11-25 12:39:07 - __main__ - INFO - Found 6 paragraph elements
+2025-11-25 12:39:07 - __main__ - DEBUG - Found: 2024 - 2024 Annual Report - Posted: Posted: August 28, 2025
+2025-11-25 12:39:07 - __main__ - DEBUG - Found: 2023 - 2023 Annual Report - Posted: Posted: August 6, 2024
+2025-11-25 12:39:07 - __main__ - DEBUG - Found: 2022 - 2022 Annual Report - Posted: Posted: July 20, 2023
+2025-11-25 12:39:07 - __main__ - DEBUG - Found: 2021 - 2021 Annual Report - Posted: Posted: August 8, 2022
+2025-11-25 12:39:07 - __main__ - DEBUG - Found: 2020 - 2020 Annual Report - Posted: Posted: August 16, 2021
+2025-11-25 12:39:07 - __main__ - INFO - Extracted 5 valid report links
+2025-11-25 12:39:07 - __main__ - INFO - Mode: Latest year - 2024
+2025-11-25 12:39:07 - __main__ - INFO - Downloading 2024 - 2024 Annual Report
+2025-11-25 12:39:07 - __main__ - DEBUG - Page-based download: https://tpp.pensionsbc.ca/documents/d/teachers/tpp-2024-annual-report
+2025-11-25 12:39:17 - __main__ - ERROR - Could not find PDF URL on page: https://tpp.pensionsbc.ca/documents/d/teachers/tpp-2024-annual-report
+2025-11-25 12:39:23 - __main__ - INFO - Browser closed
