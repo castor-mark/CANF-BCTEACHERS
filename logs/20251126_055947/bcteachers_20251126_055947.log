@@ -1,0 +1,110 @@
+2025-11-26 05:59:49 - root - INFO - ============================================================
+2025-11-26 05:59:49 - root - INFO - Logging initialized
+2025-11-26 05:59:49 - root - INFO - Log file: ./logs\20251126_055947\bcteachers_20251126_055947.log
+2025-11-26 05:59:49 - root - INFO - Log level: DEBUG
+2025-11-26 05:59:49 - root - INFO - Run timestamp: 20251126_055947
+2025-11-26 05:59:49 - root - INFO - ============================================================
+2025-11-26 05:59:49 - __main__ - INFO - 
+2025-11-26 05:59:49 - __main__ - INFO - ================================================================================
+2025-11-26 05:59:49 - __main__ - INFO - BC TEACHERS' PENSION PLAN - DATA COLLECTION WORKFLOW
+2025-11-26 05:59:49 - __main__ - INFO - ================================================================================
+2025-11-26 05:59:49 - __main__ - INFO - Run timestamp: 20251126_055947
+2025-11-26 05:59:49 - __main__ - INFO - Target year: 2024
+2025-11-26 05:59:49 - __main__ - INFO - Process all years: False
+2025-11-26 05:59:49 - __main__ - INFO - ================================================================================
+2025-11-26 05:59:49 - __main__ - INFO - 
+2025-11-26 05:59:49 - __main__ - INFO - 
+2025-11-26 05:59:49 - __main__ - INFO - STEP 1: DOWNLOADING ANNUAL REPORTS
+2025-11-26 05:59:49 - __main__ - INFO - --------------------------------------------------------------------------------
+2025-11-26 05:59:53 - scraper - INFO - Chrome driver initialized
+2025-11-26 05:59:53 - scraper - INFO - Download directory: C:\Users\Mark Castro\Documents\CANF-BCTEACHERS\downloads\20251126_055947
+2025-11-26 05:59:53 - scraper - INFO - Navigating to https://tpp.pensionsbc.ca/annual-report
+2025-11-26 06:00:04 - scraper - INFO - Page loaded successfully
+2025-11-26 06:00:04 - scraper - INFO - Extracting report links...
+2025-11-26 06:00:04 - scraper - INFO - Found annual reports container
+2025-11-26 06:00:04 - scraper - INFO - Found 6 paragraph elements
+2025-11-26 06:00:04 - scraper - DEBUG - Found: 2024 - 2024 Annual Report - Posted: Posted: August 28, 2025
+2025-11-26 06:00:05 - scraper - DEBUG - Found: 2023 - 2023 Annual Report - Posted: Posted: August 6, 2024
+2025-11-26 06:00:05 - scraper - DEBUG - Found: 2022 - 2022 Annual Report - Posted: Posted: July 20, 2023
+2025-11-26 06:00:05 - scraper - DEBUG - Found: 2021 - 2021 Annual Report - Posted: Posted: August 8, 2022
+2025-11-26 06:00:05 - scraper - DEBUG - Found: 2020 - 2020 Annual Report - Posted: Posted: August 16, 2021
+2025-11-26 06:00:05 - scraper - INFO - Extracted 5 valid report links
+2025-11-26 06:00:05 - scraper - INFO - Mode: Specific year 2024 - 1 report(s)
+2025-11-26 06:00:05 - scraper - INFO - Downloading 2024 - 2024 Annual Report
+2025-11-26 06:00:05 - scraper - DEBUG - Page-based download (auto-download): https://tpp.pensionsbc.ca/documents/d/teachers/tpp-2024-annual-report
+2025-11-26 06:00:05 - scraper - INFO - Downloading 2024 via browser navigation - 2024 Annual Report
+2025-11-26 06:00:15 - scraper - INFO - Downloaded: 2024 - 14914338 bytes
+2025-11-26 06:00:19 - scraper - INFO - Browser closed
+2025-11-26 06:00:19 - __main__ - INFO - ✓ Downloaded 1 report(s)
+2025-11-26 06:00:19 - __main__ - INFO - 
+2025-11-26 06:00:19 - __main__ - INFO - 
+2025-11-26 06:00:19 - __main__ - INFO - STEP 2: PARSING INVESTMENT TABLES
+2025-11-26 06:00:19 - __main__ - INFO - --------------------------------------------------------------------------------
+2025-11-26 06:00:19 - __main__ - INFO - Parsing 2024 report...
+2025-11-26 06:00:19 - parser - INFO - Parsing 2024 report: C:\Users\Mark Castro\Documents\CANF-BCTEACHERS\downloads\20251126_055947\2024\(PDF) 2024 Annual report.pdf
+2025-11-26 06:00:19 - parser - INFO - Searching for INVESTMENT PORTFOLIO table...
+2025-11-26 06:00:25 - parser - INFO - Found INVESTMENT PORTFOLIO table on page 39
+2025-11-26 06:00:25 - parser - INFO - Using OCR for text extraction...
+2025-11-26 06:00:25 - pypdfium2._lazy - DEBUG - Evaluating lazy import 'PIL.Image' ...
+2025-11-26 06:00:25 - pytesseract - DEBUG - ['C:\\Program Files\\Tesseract-OCR\\tesseract.exe', 'C:\\Users\\MARKCA~1\\AppData\\Local\\Temp\\tess_dq211b1x_input.PNG', 'C:\\Users\\MARKCA~1\\AppData\\Local\\Temp\\tess_dq211b1x', '--oem', '3', '--psm', '6', 'txt']
+2025-11-26 06:00:27 - parser - DEBUG - Extracted SHORTTERMINVESTMENTS: 623.0 (3+digits)
+2025-11-26 06:00:27 - parser - DEBUG - Extracted LEVERAGE: -4142.0 (negative)
+2025-11-26 06:00:27 - parser - DEBUG - Extracted BONDS: 10621.0 (comma)
+2025-11-26 06:00:27 - parser - DEBUG - Extracted CREDIT: 6584.0 (comma)
+2025-11-26 06:00:27 - parser - DEBUG - Extracted MORTGAGES: 1854.0 (comma)
+2025-11-26 06:00:27 - parser - DEBUG - Extracted DOMESTICEQUITIES: 1214.0 (comma)
+2025-11-26 06:00:27 - parser - DEBUG - Extracted DEVELOPEDEQUITIES: 4376.0 (comma)
+2025-11-26 06:00:27 - parser - DEBUG - Extracted EMEQUITIES: 1144.0 (comma)
+2025-11-26 06:00:27 - parser - DEBUG - Extracted REALESTATE: 6481.0 (comma)
+2025-11-26 06:00:27 - parser - DEBUG - Extracted PRIVATEEQUITY: 6663.0 (comma)
+2025-11-26 06:00:27 - parser - DEBUG - Extracted INFRASTRUCTURE: 5651.0 (comma)
+2025-11-26 06:00:27 - parser - DEBUG - Extracted CENTRCURMANAGE: 256.0 (3+digits)
+2025-11-26 06:00:27 - parser - DEBUG - Extracted CASH: 8.0 (1-2digits)
+2025-11-26 06:00:27 - parser - DEBUG - Extracted TOTAL: 41333.0 (comma)
+2025-11-26 06:00:27 - parser - INFO - Extracting table from 2024 report: C:\Users\Mark Castro\Documents\CANF-BCTEACHERS\downloads\20251126_055947\2024\(PDF) 2024 Annual report.pdf
+2025-11-26 06:00:27 - parser - INFO - Searching for INVESTMENT PORTFOLIO table...
+2025-11-26 06:00:32 - parser - INFO - Found INVESTMENT PORTFOLIO table on page 39
+2025-11-26 06:00:32 - parser - INFO - Attempting structured table extraction...
+2025-11-26 06:00:32 - parser - INFO - Found 1 table(s) on page
+2025-11-26 06:00:32 - parser - INFO - Table saved to: C:\Users\Mark Castro\Documents\CANF-BCTEACHERS\downloads\20251126_055947\2024\extracted_tables\investment_table_2024.txt
+2025-11-26 06:00:32 - parser - WARNING - Missing categories: ['OTHER']
+2025-11-26 06:00:32 - parser - INFO - Successfully extracted 14 investment categories
+2025-11-26 06:00:32 - __main__ - INFO -   ✓ 2024: Extracted 14 categories
+2025-11-26 06:00:32 - __main__ - INFO - ✓ Parsed 1 report(s)
+2025-11-26 06:00:32 - __main__ - INFO - 
+2025-11-26 06:00:32 - __main__ - INFO - 
+2025-11-26 06:00:32 - __main__ - INFO - STEP 3: GENERATING OUTPUT FILES
+2025-11-26 06:00:32 - __main__ - INFO - --------------------------------------------------------------------------------
+2025-11-26 06:00:32 - file_generator - INFO - ============================================================
+2025-11-26 06:00:32 - file_generator - INFO - Generating output files...
+2025-11-26 06:00:32 - file_generator - INFO - ============================================================
+2025-11-26 06:00:32 - file_generator - INFO - Output directory: ./output\20251126_055947\20251126_055947
+2025-11-26 06:00:32 - file_generator - INFO - Generating DATA Excel file...
+2025-11-26 06:00:32 - file_generator - INFO - DATA file generated: CANF_BCTEACHERS_DATA_20251126.xls
+2025-11-26 06:00:32 - file_generator - INFO -   Rows: 3 (2 header + 1 data)
+2025-11-26 06:00:32 - file_generator - INFO -   Columns: 16 (1 year + 15 metrics)
+2025-11-26 06:00:32 - file_generator - INFO - Generating META Excel file...
+2025-11-26 06:00:32 - file_generator - INFO - META file generated: CANF_BCTEACHERS_META_20251126.xls
+2025-11-26 06:00:32 - file_generator - INFO -   Rows: 16 (1 header + 15 metrics)
+2025-11-26 06:00:32 - file_generator - INFO - Creating ZIP archive...
+2025-11-26 06:00:32 - file_generator - INFO -   Added: CANF_BCTEACHERS_DATA_20251126.xls
+2025-11-26 06:00:32 - file_generator - INFO -   Added: CANF_BCTEACHERS_META_20251126.xls
+2025-11-26 06:00:32 - file_generator - INFO - ZIP archive created: CANF_BCTEACHERS_20251126.zip (3,858 bytes)
+2025-11-26 06:00:32 - file_generator - INFO - ============================================================
+2025-11-26 06:00:32 - file_generator - INFO - All output files generated successfully
+2025-11-26 06:00:32 - file_generator - INFO - ============================================================
+2025-11-26 06:00:32 - __main__ - INFO - ✓ Generated output files in: ./output\20251126_055947\20251126_055947
+2025-11-26 06:00:32 - __main__ - INFO - 
+2025-11-26 06:00:32 - __main__ - INFO - 
+2025-11-26 06:00:32 - __main__ - INFO - ================================================================================
+2025-11-26 06:00:32 - __main__ - INFO - WORKFLOW COMPLETED SUCCESSFULLY
+2025-11-26 06:00:32 - __main__ - INFO - ================================================================================
+2025-11-26 06:00:32 - __main__ - INFO - Downloaded:       1 PDF(s)
+2025-11-26 06:00:32 - __main__ - INFO - Parsed:           1 report(s)
+2025-11-26 06:00:32 - __main__ - INFO - Output directory: ./output\20251126_055947\20251126_055947
+2025-11-26 06:00:32 - __main__ - INFO - 
+2025-11-26 06:00:32 - __main__ - INFO - Generated files:
+2025-11-26 06:00:32 - __main__ - INFO -   - DATA: CANF_BCTEACHERS_DATA_20251126.xls
+2025-11-26 06:00:32 - __main__ - INFO -   - META: CANF_BCTEACHERS_META_20251126.xls
+2025-11-26 06:00:32 - __main__ - INFO -   - ZIP:  CANF_BCTEACHERS_20251126.zip
+2025-11-26 06:00:32 - __main__ - INFO - ================================================================================

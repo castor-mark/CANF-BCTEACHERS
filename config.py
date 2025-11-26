@@ -31,7 +31,7 @@ USE_TIMESTAMPED_FOLDERS = True
 # Target year for data extraction
 # Set to None to auto-detect most recent year (latest available)
 # Format: 2024, 2023, etc.
-TARGET_YEAR = 2022   # Options: None (latest), 2024, 2023, 2022, etc.
+TARGET_YEAR = None   # Options: None (latest), 2024, 2023, 2022, etc.
 
 # When set to True, process all available years from the page
 PROCESS_ALL_YEARS = False
